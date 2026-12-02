@@ -917,3 +917,56 @@ body.dark-mode .no-results h3 {
     opacity: 1 !important;
     visibility: visible !important;
 }
+/* =========================================
+   EASYTOOLS365 - DARK MODE CARD FIX
+   ========================================= */
+
+body.dark-mode .category-card,
+body.dark-mode .tool-card,
+body.dark-mode .feature-card {
+    background: #1e293b !important;
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #f8fafc !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Judul kartu */
+body.dark-mode .category-card h3,
+body.dark-mode .tool-card h3,
+body.dark-mode .feature-card h3 {
+    color: #f8fafc !important;
+    -webkit-text-fill-color: #f8fafc !important;
+    opacity: 1 !important;
+}
+
+/* Deskripsi kartu */
+body.dark-mode .category-card p,
+body.dark-mode .tool-card p,
+body.dark-mode .feature-card p {
+    color: #cbd5e1 !important;
+    -webkit-text-fill-color: #cbd5e1 !important;
+    opacity: 1 !important;
+}
+
+/* Ikon kartu */
+body.dark-mode .category-card .tool-icon,
+body.dark-mode .tool-card .tool-icon,
+body.dark-mode .feature-card .tool-icon {
+    background: #263b58 !important;
+}
+
+/* Link tombol */
+body.dark-mode .category-card a,
+body.dark-mode .tool-card a,
+body.dark-mode .feature-card a {
+    color: #60a5fa !important;
+}
+
+/* Efek hover */
+body.dark-mode .category-card:hover,
+body.dark-mode .tool-card:hover,
+body.dark-mode .feature-card:hover {
+    background: #26364d !important;
+    border-color: #3b82f6 !important;
+}
