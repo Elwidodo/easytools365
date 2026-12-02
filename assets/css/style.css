@@ -827,3 +827,37 @@ body.dark-mode .navbar-brand .text-warning {
     flex-shrink: 0;
     margin-right: 8px;
 }
+
+
+/* =========================================
+   FIX KONTRAS JUDUL KARTU - MODE TERANG
+   Memastikan judul kategori dan tools terbaca.
+========================================= */
+
+body:not(.dark-mode) .section-heading h2,
+body:not(.dark-mode) .category-card h3,
+body:not(.dark-mode) .tool-card h3,
+body:not(.dark-mode) .feature-card h3,
+body:not(.dark-mode) .no-results h3 {
+    color: #0f172a !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #0f172a !important;
+}
+
+/* Kartu pada tampilan saat ini memakai latar putih,
+   jadi judul kartu harus tetap gelap meskipun halaman dark mode. */
+.category-card h3,
+.tool-card h3,
+.feature-card h3 {
+    color: #0f172a !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #0f172a !important;
+}
+
+/* Judul section dan pesan tanpa hasil mengikuti tema halaman. */
+body.dark-mode .section-heading h2,
+body.dark-mode .no-results h3 {
+    color: #f8fafc !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #f8fafc !important;
+}
