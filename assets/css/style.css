@@ -970,3 +970,85 @@ body.dark-mode .feature-card:hover {
     background: #26364d !important;
     border-color: #3b82f6 !important;
 }
+
+
+/* =========================================
+   EASYTOOLS365 - TOOL FORM & BREADCRUMB THEME FIX
+   QR Code Generator dan halaman tools lainnya.
+   Mode terang tetap memakai style bawaan.
+========================================= */
+
+body.dark-mode .tool-page input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+body.dark-mode .tool-page textarea,
+body.dark-mode .tool-page select,
+body.dark-mode .tool-page .form-control,
+body.dark-mode .tool-page .form-select,
+body.dark-mode .tool-page .input-group-text {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+    border-color: #475569 !important;
+    caret-color: #f8fafc;
+}
+
+body.dark-mode .tool-page input::placeholder,
+body.dark-mode .tool-page textarea::placeholder,
+body.dark-mode .tool-page .form-control::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1;
+}
+
+body.dark-mode .tool-page input:focus,
+body.dark-mode .tool-page textarea:focus,
+body.dark-mode .tool-page select:focus,
+body.dark-mode .tool-page .form-control:focus,
+body.dark-mode .tool-page .form-select:focus {
+    background-color: #111c31 !important;
+    color: #f8fafc !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.18) !important;
+}
+
+body.dark-mode .tool-page label,
+body.dark-mode .tool-page .form-label,
+body.dark-mode .tool-page .input-label,
+body.dark-mode .tool-page small,
+body.dark-mode .tool-page .form-text {
+    color: #e2e8f0;
+}
+
+/* Breadcrumb on dark mode */
+body.dark-mode .tool-page .breadcrumb,
+body.dark-mode .tool-page nav[aria-label="breadcrumb"] .breadcrumb {
+    background: transparent !important;
+}
+
+body.dark-mode .breadcrumb-item,
+body.dark-mode .breadcrumb-item.active {
+    color: #cbd5e1 !important;
+    -webkit-text-fill-color: #cbd5e1 !important;
+    opacity: 1 !important;
+}
+
+body.dark-mode .breadcrumb-item a {
+    color: #60a5fa !important;
+    -webkit-text-fill-color: #60a5fa !important;
+}
+
+body.dark-mode .breadcrumb-item + .breadcrumb-item::before {
+    color: #64748b !important;
+}
+
+/* Fallback for tool pages without .tool-page wrapper */
+body.dark-mode textarea.form-control,
+body.dark-mode input.form-control:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+body.dark-mode select.form-select {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+    border-color: #475569 !important;
+}
+
+body.dark-mode textarea.form-control::placeholder,
+body.dark-mode input.form-control::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1;
+}
