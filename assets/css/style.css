@@ -830,34 +830,90 @@ body.dark-mode .navbar-brand .text-warning {
 
 
 /* =========================================
-   FIX KONTRAS JUDUL KARTU - MODE TERANG
-   Memastikan judul kategori dan tools terbaca.
+   EASYTOOLS365 - THEME-AWARE CONTRAST FIX
+   Semua judul dan kartu mengikuti mode terang/gelap.
 ========================================= */
 
-body:not(.dark-mode) .section-heading h2,
-body:not(.dark-mode) .category-card h3,
-body:not(.dark-mode) .tool-card h3,
-body:not(.dark-mode) .feature-card h3,
-body:not(.dark-mode) .no-results h3 {
-    color: #0f172a !important;
-    opacity: 1 !important;
-    -webkit-text-fill-color: #0f172a !important;
+/* Section backgrounds follow the active theme */
+.tools-section,
+.why-section {
+    background: var(--background) !important;
 }
 
-/* Kartu pada tampilan saat ini memakai latar putih,
-   jadi judul kartu harus tetap gelap meskipun halaman dark mode. */
+/* Cards follow the active theme */
+.category-card,
+.tool-card,
+.feature-card {
+    color: var(--text) !important;
+    background: var(--surface) !important;
+    border-color: var(--border);
+}
+
+/* Card headings: dark in light mode, light in dark mode */
 .category-card h3,
 .tool-card h3,
 .feature-card h3 {
-    color: #0f172a !important;
+    color: var(--text) !important;
+    -webkit-text-fill-color: var(--text) !important;
     opacity: 1 !important;
-    -webkit-text-fill-color: #0f172a !important;
+    visibility: visible !important;
 }
 
-/* Judul section dan pesan tanpa hasil mengikuti tema halaman. */
+/* Main section headings follow the active theme */
+.section-heading h2,
+.no-results h3 {
+    color: var(--text) !important;
+    -webkit-text-fill-color: var(--text) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Supporting text follows the active theme */
+.category-card p,
+.tool-card p,
+.feature-card p,
+.section-heading p,
+.no-results p {
+    color: var(--text-light);
+}
+
+/* Explicit theme safeguards */
+body:not(.dark-mode) {
+    --background: #f8fafc;
+    --surface: #ffffff;
+    --text: #0f172a;
+    --text-light: #64748b;
+    --border: #e2e8f0;
+}
+
+body.dark-mode {
+    --background: #0f172a;
+    --surface: #172033;
+    --text: #f8fafc;
+    --text-light: #94a3b8;
+    --border: #334155;
+}
+
+body.dark-mode .tools-section,
+body.dark-mode .why-section {
+    background: var(--background) !important;
+}
+
+body.dark-mode .category-card,
+body.dark-mode .tool-card,
+body.dark-mode .feature-card {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+    border-color: var(--border);
+}
+
+body.dark-mode .category-card h3,
+body.dark-mode .tool-card h3,
+body.dark-mode .feature-card h3,
 body.dark-mode .section-heading h2,
 body.dark-mode .no-results h3 {
     color: #f8fafc !important;
-    opacity: 1 !important;
     -webkit-text-fill-color: #f8fafc !important;
+    opacity: 1 !important;
+    visibility: visible !important;
 }
